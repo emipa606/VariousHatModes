@@ -3,8 +3,8 @@
   <!--CE모자-->
   <ThingDef Class="VariousHatModes.DisableApparelColor" ParentName="DRVHM_ApparelNoColorBase">
     <defName>DRVHM_01Hat</defName>
-    <description>창작마당에서 많이 보던모자 아닌가요?\n\n왠지.. 사람을 한방에 죽일 수 있을꺼 같은 모자입니다.</description>
-    <label>CE 모자</label>
+    <description>Isn’t this the hat I’ve seen a lot on the Creative Hub?\n\nFor some reason… it looks like the kind of hat that could kill someone in one hit.</description>
+    <label>CE Hat</label>
     <graphicData>
       <texPath>DRVHM/01Hat</texPath>
       <graphicClass>Graphic_Single</graphicClass>
@@ -43,8 +43,8 @@
   <!--광대가발-->
   <ThingDef Class="VariousHatModes.DisableApparelColor" ParentName="DRVHM_ApparelNoColorBase">
     <defName>DRVHM_02Hat</defName>
-    <description>단체가 즐거울려면 누군가 먼저 나서야하죠. 그 첫걸음인 가발입니다.</description>
-    <label>광대가발</label>
+    <description>For a group to have fun, someone has to take the lead. Wearing a wig is that first step.</description>
+    <label>Jester's Wig</label>
     <graphicData>
       <texPath>DRVHM/02Hat</texPath>
       <graphicClass>Graphic_Single</graphicClass>
@@ -80,8 +80,8 @@
   <!--#1캡-->
   <ThingDef Class="VariousHatModes.DisableApparelColor" ParentName="DRVHM_ApparelNoColorBase">
     <defName>DRVHM_03Hat</defName>
-    <description>손안대고 음료를 마실 수 있는 모자입니다. 현대문명의 발전이죠.\n\n(실제로 허기를 채워주진 않습니다.)</description>
-    <label>#1캡</label>
+    <description>This is a hat that lets you drink without using your hands. It’s a sign of modern civilization.\n\n(It doesn’t actually satisfy your hunger.)</description>
+    <label>#1Cap</label>
     <graphicData>
       <texPath>DRVHM/03Hat</texPath>
       <graphicClass>Graphic_Single</graphicClass>
@@ -118,8 +118,8 @@
   <!--마술사 모자-->
   <ThingDef Class="VariousHatModes.DisableApparelColor" ParentName="DRVHM_ApparelNoColorBase">
     <defName>DRVHM_04Hat</defName>
-    <description>이 모자를 쓰면 왠지 손이 눈보다 빨라지는 것 같습니다.</description>
-    <label>마술사 모자</label>
+    <description>When I wear this hat, it feels like my hands move faster than my eyes.</description>
+    <label>Wizard's Hat</label>
     <graphicData>
       <texPath>DRVHM/04Hat</texPath>
       <graphicClass>Graphic_Single</graphicClass>
@@ -155,8 +155,8 @@
   <!--왕관-->
   <ThingDef Class="VariousHatModes.DisableApparelColor" ParentName="DRVHM_ApparelNoColorBase">
     <defName>DRVHM_05Hat</defName>
-    <description>이 구역의 지도자는 그의 마땅한 모자가 필요한 법이죠.</description>
-    <label>왕관</label>
+    <description>A leader of this district simply must have the hat he deserves.</description>
+    <label>Crown</label>
     <graphicData>
       <texPath>DRVHM/05Hat</texPath>
       <graphicClass>Graphic_Single</graphicClass>
@@ -196,8 +196,8 @@
   <!--군밤모자-->
   <ThingDef ParentName="DRVHM_ApparelColorBase">
     <defName>DRVHM_06Hat</defName>
-    <description>어릴적 군밤장수들이 자주쓰던 모자입니다. 귀를 덮어주며, 안쪽은 털로 마감되어있어 따뜻합니다.</description>
-    <label>군밤모자</label>
+    <description>This is the kind of hat that chestnut vendors often wore when I was a child. It covers the ears, and the inside is lined with fur, making it warm.</description>
+    <label>Roasted Chestnut Hat</label>
     <graphicData>
       <texPath>DRVHM/06Hat</texPath>
       <graphicClass>Graphic_Single</graphicClass>
@@ -233,8 +233,8 @@
   <!--마스크캡-->
   <ThingDef ParentName="DRVHM_ApparelColorBase">
     <defName>DRVHM_07Hat</defName>
-    <description>왠지 범죄자처럼 보이는 마스크가 캡입니다.\n\n캡 안쪽은 털로 마감되어 있고, 마스크도 두꺼워 얼굴을 전체적으로 따뜻하게 유지시켜 줍니다.</description>
-    <label>마스크캡</label>
+    <description>The cap features a mask that somehow makes you look like a criminal.\n\nThe inside of the cap is lined with fur, and the thick mask helps keep your entire face warm.</description>
+    <label>Mask Cap</label>
     <graphicData>
       <texPath>DRVHM/07Hat</texPath>
       <graphicClass>Graphic_Single</graphicClass>
@@ -273,8 +273,8 @@
   <!--무늬 털모자-->
   <ThingDef ParentName="DRVHM_ApparelColorBase">
     <defName>DRVHM_08Hat</defName>
-    <description>일반 털모자가 성능은 똑같지만.. 외관이 참 이뻐요!\n\n전체적으로 머리를 감싸주어 한파도 거뜬하게 보낼 수 있습니다.</description>
-    <label>무늬 털모자</label>
+    <description>Regular fur hats have the same performance, but... they look really cute!\n\nThey wrap around your entire head, so you can easily weather even the coldest snaps.</description>
+    <label>Patterned Fur Hat</label>
     <graphicData>
       <texPath>DRVHM/08Hat</texPath>
       <graphicClass>Graphic_Single</graphicClass>
@@ -310,8 +310,8 @@
   <!--복면-->
   <ThingDef ParentName="DRVHM_ApparelColorBase">
     <defName>DRVHM_09Hat</defName>
-    <description>테러리스트들이 신원을 감추기 위해 자주쓰는 복면 입니다.\n\n얼굴은 빈틈없이 덮어주어 엄청 따뜻힙니다.</description>
-    <label>복면</label>
+    <description>This is a mask frequently used by terrorists to conceal their identities.\n\nIt covers the face completely, making it incredibly warm.</description>
+    <label>Mask</label>
     <graphicData>
       <texPath>DRVHM/09Hat</texPath>
       <graphicClass>Graphic_Single</graphicClass>
@@ -346,8 +346,8 @@
   <!--비니-->
   <ThingDef ParentName="DRVHM_ApparelColorBase">
     <defName>DRVHM_10Hat</defName>
-    <description>평범한 비니 입니다. 전체적으로 두껍고 따뜻하며 만들기 쉬워 많이들 애용합니다.</description>
-    <label>비니</label>
+    <description>This is a plain beanie. It’s thick and warm overall, and since it’s easy to make, it’s a popular choice.</description>
+    <label>Beanie</label>
     <graphicData>
       <texPath>DRVHM/10Hat</texPath>
       <graphicClass>Graphic_Single</graphicClass>
@@ -383,8 +383,8 @@
   <!--털모자-->
   <ThingDef ParentName="DRVHM_ApparelColorBase">
     <defName>DRVHM_11Hat</defName>
-    <description>뜨게질로 만든 털모자 입니다.\n\n전체적으로 머리를 감싸주어 한파도 거뜬하게 보낼 수 있습니다.</description>
-    <label>털모자</label>
+    <description>This is a knitted wool hat.\n\nIt wraps around your entire head, so you can easily weather even the coldest snaps.</description>
+    <label>Fur Hat</label>
     <graphicData>
       <texPath>DRVHM/11Hat</texPath>
       <graphicClass>Graphic_Single</graphicClass>
@@ -420,8 +420,8 @@
   <!--밀짚모자-->
   <ThingDef Class="VariousHatModes.DisableApparelColor" ParentName="DRVHM_ApparelNoColorBase">
     <defName>DRVHM_12Hat</defName>
-    <description>건초로 엮어 만든 밀짚모자 입니다.\n\n머리 사이로 통풍이 잘되 한 여름에도 시원 합니다.</description>
-    <label>밀짚모자</label>
+    <description>This is a straw hat woven from hay.\n\nIt allows air to circulate through your hair, keeping you cool even in the height of summer.</description>
+    <label>Straw Hat</label>
     <graphicData>
       <texPath>DRVHM/12Hat</texPath>
       <graphicClass>Graphic_Single</graphicClass>
@@ -456,8 +456,8 @@
   <!--벙거지-->
   <ThingDef ParentName="DRVHM_ApparelColorBase">
     <defName>DRVHM_13Hat</defName>
-    <description>스트리트 패션의 필수인 벙거지 입니다.\n\n얼굴 전체를 자외선으로부터 보호 해주어 피부가 타는걸 막아줍니다.</description>
-    <label>벙거지</label>
+    <description>This bucket hat is a must-have for street fashion.\n\nIt protects your entire face from UV rays, preventing sunburn.</description>
+    <label>Boater hat</label>
     <graphicData>
       <texPath>DRVHM/13Hat</texPath>
       <graphicClass>Graphic_Single</graphicClass>
@@ -494,8 +494,8 @@
   <!--여름캡-->
   <ThingDef ParentName="DRVHM_ApparelColorBase">
     <defName>DRVHM_14Hat</defName>
-    <description>여름에도 시원하게 쓸 수 있는 캡모자 입니다. 전체적으로 얆으며, 뒤쪽은 구멍이 뚫려있어 시원합니다.</description>
-    <label>여름캡</label>
+    <description>This is a cap that keeps you cool even in the summer. It’s thin overall, and the back is perforated for ventilation.</description>
+    <label>Summer Cap</label>
     <graphicData>
       <texPath>DRVHM/14Hat</texPath>
       <graphicClass>Graphic_Single</graphicClass>
@@ -531,8 +531,8 @@
   <!--정글모-->
   <ThingDef ParentName="DRVHM_ApparelColorBase">
     <defName>DRVHM_15Hat</defName>
-    <description>대한민국 장병들의 필수 모자 입니다. 한여름의 작업도 그럭저럭 할만하게 만들어 주거든요.</description>
-    <label>정글모</label>
+    <description>This is an essential hat for South Korean soldiers. It makes working in the height of summer somewhat bearable.</description>
+    <label>Jungle Mode</label>
     <graphicData>
       <texPath>DRVHM/15Hat</texPath>
       <graphicClass>Graphic_Single</graphicClass>
@@ -568,8 +568,8 @@
   <!--터번-->
   <ThingDef ParentName="DRVHM_ApparelColorBase">
     <defName>DRVHM_16Hat</defName>
-    <description>이슬람교도나 인도인이 머리에 둘러 감는 수건입니다.</description>
-    <label>터번</label>
+    <description>It is a headscarf worn by Muslims and Indians.</description>
+    <label>Turban</label>
     <graphicData>
       <texPath>DRVHM/16Hat</texPath>
       <graphicClass>Graphic_Single</graphicClass>
@@ -605,8 +605,8 @@
   <!--페도라-->
   <ThingDef ParentName="DRVHM_ApparelColorBase">
     <defName>DRVHM_17Hat</defName>
-    <description>차양이 위로 휜 중절모의 일종. 펠트제로 춤이 낮은 것이 특징입니다.\n\n선글라스로 멋스러움도 연출 가능합니다.</description>
-    <label>페도라</label>
+    <description>A type of fedora with an upward-curved brim. It is characterized by its low crown made of felt.\n\nYou can also use sunglasses to add a stylish touch.</description>
+    <label>Fedora</label>
     <graphicData>
       <texPath>DRVHM/17Hat</texPath>
       <graphicClass>Graphic_Single</graphicClass>
